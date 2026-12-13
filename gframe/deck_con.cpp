@@ -426,7 +426,7 @@ bool DeckBuilder::OnEvent(const irr::SEvent& event) {
 			case BUTTON_ADVANCED_FILTER_OK: {
 				PrepareAdvancedFilters();
 				mainGame->HideElement(mainGame->windowAdvancedFilter);
-				StartFilter();
+				StartFilter(true);
 				break;
 			}
 			case BUTTON_ADVANCED_FILTER_CLEAR: {
